@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyAutoGUI
+failsafe/
+
+# TensorFlow model files (keep the structure, exclude large files if needed)
+# Uncomment if you want to exclude model files:
+# inference_graph/*.pb
+# inference_graph/*.meta
+# inference_graph/*.data-*
+# inference_graph/*.index
+
+# Test videos (too large for GitHub)
+*.mp4
+*.avi
+*.mov
+
+# Large TensorFlow model files (can be downloaded separately)
+inference_graph/frozen_inference_graph.pb
+inference_graph/model.ckpt.data-00000-of-00001
+inference_graph/model.ckpt.meta
+inference_graph/model.ckpt.index
+inference_graph/saved_model/saved_model.pb
+
+# Compiled Arduino
+*.o
+*.a
+*.so
+
+# PyLint
+.pylintrc
+
+# pytest
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Windows
+Thumbs.db
